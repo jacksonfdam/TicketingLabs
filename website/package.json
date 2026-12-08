@@ -10,7 +10,7 @@
   "dependencies": {
     "highlight.js": "^11.11.1",
     "mermaid": "^11.16.0",
-    "next": "^16.2.10",
+    "next": "^16.4.5",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-markdown": "^10.1.0",
@@ -24,5 +24,8 @@
     "@types/react-dom": "^19.2.0",
     "tailwindcss": "^4.3.3",
     "typescript": "~5.9.0"
+  },
+  "overrides": {
+    "dompurify": "^3.5.0"
   }
 }
