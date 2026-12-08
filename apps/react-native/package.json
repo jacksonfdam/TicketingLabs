@@ -39,5 +39,12 @@
       "^.+\\.tsx?$": "@swc/jest"
     }
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "cross-spawn": "^7.1.1",
+    "node-forge": "^1.4.4",
+    "terser": "^5.51.3",
+    "ws@^7.5.10": "^7.5.14",
+    "ws@^8": "^8.23.0"
+  }
 }
